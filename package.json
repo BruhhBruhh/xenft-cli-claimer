@@ -1,0 +1,35 @@
+{
+  "name": "xenft-cli-claimer",
+  "version": "1.0.0",
+  "description": "CLI tool for claiming matured XENFTs on Ethereum, Optimism, and Base networks",
+  "main": "xenft-claimer.js",
+  "bin": {
+    "xenft-claim": "./xenft-claimer.js"
+  },
+  "scripts": {
+    "start": "node xenft-claimer.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "xenft",
+    "xen",
+    "cli",
+    "ethereum",
+    "optimism",
+    "base",
+    "blockchain",
+    "crypto"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.8.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "your-repo-url"
+  }
+}
